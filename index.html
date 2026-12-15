@@ -3,12 +3,85 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Pawsitive Futures</title>
+    <meta name="description" content="Meet Luna and Milo and discover the animals looking for a loving home.">
+    <title>Pawsitive Futures | Home</title>
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
-    <header></header>
-    <main></main>
-    <footer></footer>
+    <!-- The header keeps the logo and navigation at the top. -->
+    <header class="siteHeader">
+      <a class="siteBrand" href="index.html" aria-label="Pawsitive Futures home">
+        <img src="images/pawsitive-futures-logo.png" alt="Pawsitive Futures">
+      </a>
+      <nav class="siteNav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="#animals">Adopt</a>
+        <a href="#mission">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- This welcome area uses the puppy photo from the home mockup. -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="heroCopy">
+          <p class="eyebrow">Home / Adoption</p>
+          <h1 id="hero-title">Every paw deserves a home.</h1>
+          <p class="heroDescription">A little love can change a life. Meet your new best friend.</p>
+        </div>
+        <!-- Smaller files help the picture fit smaller screens. -->
+        <picture class="heroImage">
+          <source media="(max-width: 40rem)" srcset="images/home-hero-puppy-paws-mobile.png">
+          <source media="(max-width: 64rem)" srcset="images/home-hero-puppy-paws-tablet.png">
+          <img src="images/home-hero-puppy-paws-desktop.png" alt="A person gently touching two puppies' paws.">
+        </picture>
+        <a class="heroAction" href="#animals">Meet our animals</a>
+      </section>
+
+      <!-- This list shows the pets featured in the home design. -->
+      <section class="animalsSection" id="animals" aria-labelledby="animals-title">
+        <p class="eyebrow">Meet your friend</p>
+        <h2 id="animals-title">Little paws, big stories.</h2>
+        <p class="sectionIntro">Every animal has a story waiting for a new chapter.</p>
+
+        <ul class="animalList">
+          <li>
+            <article class="animalCard">
+              <picture>
+                <source media="(max-width: 40rem)" srcset="images/luna-tabby-cat-mobile.png">
+                <source media="(max-width: 64rem)" srcset="images/luna-tabby-cat-tablet.png">
+                <img src="images/luna-tabby-cat-desktop.png" alt="Luna, a tabby cat resting on a dark blanket." loading="lazy">
+              </picture>
+              <h3>Luna</h3>
+              <p>2 years old, cat</p>
+            </article>
+          </li>
+          <li>
+            <article class="animalCard">
+              <picture>
+                <source media="(max-width: 40rem)" srcset="images/milo-puppy-mobile.png">
+                <source media="(max-width: 64rem)" srcset="images/milo-puppy-tablet.png">
+                <img src="images/milo-puppy-desktop.png" alt="Milo, a young puppy sitting on grass." loading="lazy">
+              </picture>
+              <h3>Milo</h3>
+              <p>1 year old, dog</p>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <!--  text shares the mission shown in the About design. -->
+      <section class="missionSection" id="mission" aria-labelledby="mission-title">
+        <h2 id="mission-title">Our mission</h2>
+        <p>To rescue, care for, and rehome animals in need while promoting responsible pet ownership.</p>
+      </section>
+    </main>
+
+    <footer class="siteFooter">
+      <nav class="siteNav" aria-label="Footer navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="#animals">Adopt</a>
+        <a href="#mission">About</a>
+      </nav>
+    </footer>
   </body>
 </html>
