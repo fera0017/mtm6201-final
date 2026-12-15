@@ -1,0 +1,28 @@
+:root {
+  --color-background: #ede7e7;
+  --color-surface: #ffffff;
+  --color-text: #111111;
+  --color-primary: #88746e;
+  --color-primary-dark: #69564f;
+  --color-accent: #d3bdb5;
+  --color-border: #1a1716;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--color-text);
+  background-color: var(--color-background);
+}
+
+main,
+header {
+  margin: 0 auto;
+  max-width: 70rem;
+  padding: 1.5rem;
+}
