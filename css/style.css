@@ -404,6 +404,106 @@ main,
   font-size: 0.9rem;
 }
 
+/* The About introduction follows the same centered page rhythm as Adopt. */
+.aboutIntro {
+  padding-top: 1.5rem;
+  text-align: center;
+}
+
+.aboutIntro h1 {
+  margin: 1.5rem 0 0.5rem;
+  font-size: clamp(2rem, 3vw, 3rem);
+  text-transform: uppercase;
+}
+
+.aboutTagline {
+  margin: 0 auto 2rem;
+  color: #55504e;
+  font-size: 0.9rem;
+  font-style: italic;
+  line-height: 1.3;
+}
+
+.aboutHero {
+  display: block;
+  /* Keep the banner fluid while limiting its maximum width to the mockup. */
+  width: min(100%, 39.5rem);
+  margin: 0 auto 3.5rem;
+}
+
+.aboutHero img {
+  width: 100%;
+  /* Let the source image set the height so it is not distorted. */
+  height: auto;
+}
+
+.aboutMission {
+  display: grid;
+  /* The flexible text column can shrink without pushing the image off-screen. */
+  grid-template-columns: minmax(0, 1fr) 13.5rem;
+  align-items: center;
+  gap: 2rem;
+  margin: 0 0 4rem;
+}
+
+.aboutMission h2,
+.impactSection h2 {
+  margin: 0;
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+}
+
+.aboutMission p {
+  margin: 0.5rem 0 0;
+  font-size: clamp(1.1rem, 2.2vw, 1.6rem);
+}
+
+.aboutMission img {
+  width: 13.5rem;
+  /* A square crop and cover keep the rescue photo circular without stretching it. */
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.impactSection {
+  padding-bottom: 3rem;
+  text-align: center;
+}
+
+.impactList {
+  display: grid;
+  /* Equal columns keep the three milestones balanced on wider screens. */
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.impactList li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.impactList img {
+  width: min(100%, 13rem);
+  aspect-ratio: 1.3;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.impactList h3 {
+  margin: 0.75rem 0 0;
+  font-size: 1rem;
+}
+
+.impactList p {
+  margin: 0.25rem 0 0;
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
 @media (max-width: 64rem) {
   .adoptAnimalCard picture {
     width: min(100%, 15rem);
@@ -411,6 +511,20 @@ main,
 
   .processPanel {
     background-image: url("../images/adopt-process-panel-tablet.png");
+  }
+
+  .aboutMission {
+    /* Reduce the image column before the text becomes cramped on tablets. */
+    grid-template-columns: minmax(0, 1fr) 10rem;
+    gap: 1.5rem;
+  }
+
+  .aboutMission img {
+    width: 10rem;
+  }
+
+  .impactList img {
+    width: min(100%, 11rem);
   }
 }
 
@@ -548,5 +662,77 @@ main,
 
   .processSteps h3 {
     font-size: 0.65rem;
+  }
+
+  .aboutIntro {
+    padding-top: 0.75rem;
+  }
+
+  .aboutIntro h1 {
+    margin-top: 1rem;
+    font-size: 1.8rem;
+  }
+
+  .aboutTagline {
+    margin-bottom: 1.5rem;
+    font-size: 0.8rem;
+  }
+
+  .aboutHero {
+    margin-bottom: 3.5rem;
+  }
+
+  .aboutMission {
+    /* Preserve space for the text by shrinking the companion image on phones. */
+    grid-template-columns: minmax(0, 1fr) 5.5rem;
+    align-items: start;
+    gap: 0.75rem;
+    margin-bottom: 3rem;
+  }
+
+  .aboutMission h2 {
+    font-size: 1rem;
+  }
+
+  .aboutMission p {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    line-height: 1.3;
+  }
+
+  .aboutMission img {
+    width: 5.5rem;
+  }
+
+  .impactSection {
+    padding-bottom: 2rem;
+  }
+
+  .impactSection h2 {
+    display: none;
+  }
+
+  .impactList {
+    /* Stack the milestones vertically so each one stays readable on narrow screens. */
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 0;
+    text-align: left;
+  }
+
+  .impactList li {
+    /* Place each small image beside its statistic in the compact mobile layout. */
+    flex-direction: row;
+    gap: 1.25rem;
+  }
+
+  .impactList img {
+    width: 4rem;
+    flex: 0 0 4rem;
+    aspect-ratio: 1;
+  }
+
+  .impactList h3 {
+    margin-top: 0;
   }
 }

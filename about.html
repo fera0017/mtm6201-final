@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Learn about Pawsitive Futures, our animal rescue mission, and the difference our community makes.">
+    <title>Pawsitive Futures | About</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <!-- The shared navigation keeps this page connected to the rest of the site. -->
+    <header class="siteHeader">
+      <a class="siteBrand" href="index.html" aria-label="Pawsitive Futures home">
+        <img src="images/pawsitive-futures-logo.png" alt="Pawsitive Futures">
+      </a>
+      <nav class="siteNav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="adopt.html">Adopt</a>
+        <a href="about.html" aria-current="page">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- aria-labelledby gives this section an accessible name from its heading. -->
+      <section class="aboutIntro" aria-labelledby="aboutTitle">
+        <p class="eyebrow">Home / About</p>
+        <h1 id="aboutTitle">About us</h1>
+        <p class="aboutTagline">A community dedicated to helping<br> animals find a loving home</p>
+        <picture class="aboutHero">
+          <!-- Use smaller image files on narrow screens and keep the img as the desktop fallback. -->
+          <source media="(max-width: 40rem)" srcset="images/about-hero-shelter-visit-mobile.png">
+          <source media="(max-width: 64rem)" srcset="images/about-hero-shelter-visit-tablet.png">
+          <!-- The alt text describes the meaningful scene for visitors who cannot see it. -->
+          <img src="images/about-hero-shelter-visit-desktop.png" alt="A family visiting dogs at an animal shelter.">
+        </picture>
+      </section>
+
+      <!-- A heading reference labels the section, while the paired content stays in one responsive row. -->
+      <section class="aboutMission" aria-labelledby="missionTitle">
+        <div>
+          <h2 id="missionTitle">Our mission</h2>
+          <p>To rescue, care for, and rehome animals in need, while promoting responsible pet ownership.</p>
+        </div>
+        <picture>
+          <!-- Match image size to the viewport; the img supplies the desktop version and description. -->
+          <source media="(max-width: 40rem)" srcset="images/about-mission-rescue-transport-mobile.png">
+          <source media="(max-width: 64rem)" srcset="images/about-mission-rescue-transport-tablet.png">
+          <!-- This lower-page photo loads when needed to avoid delaying the introduction. -->
+          <img src="images/about-mission-rescue-transport-desktop.png" alt="Rescue volunteers transporting animals to safety." loading="lazy">
+        </picture>
+      </section>
+
+      <!-- aria-labelledby names this section, and the list groups each related impact milestone. -->
+      <section class="impactSection" aria-labelledby="impactTitle">
+        <h2 id="impactTitle">Our impact</h2>
+        <!-- Blank alt text treats these repeated visuals as decorative; lazy loading defers below-fold images. -->
+        <ul class="impactList">
+          <li>
+            <img src="images/about-impact-adoptions.png" alt="" loading="lazy">
+            <div>
+              <h3>500+</h3>
+              <p>animals adopted</p>
+            </div>
+          </li>
+          <li>
+            <img src="images/about-impact-foster-homes.png" alt="" loading="lazy">
+            <div>
+              <h3>50+</h3>
+              <p>Foster homes</p>
+            </div>
+          </li>
+          <li>
+            <img src="images/about-impact-community-years.png" alt="" loading="lazy">
+            <div>
+              <h3>10+</h3>
+              <p>Years in the community</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="siteFooter">
+      <nav class="siteNav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="adopt.html">Adopt</a>
+        <a href="about.html" aria-current="page">About</a>
+      </nav>
+    </footer>
+  </body>
+</html>
