@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Meet the animals looking for a new home at Pawsitive Futures.">
+    <title>Pawsitive Futures | Adopt</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <!-- This header uses the same layout as the Home page. -->
+    <header class="siteHeader">
+      <a class="siteBrand" href="index.html" aria-label="Pawsitive Futures home">
+        <img src="images/pawsitive-futures-logo.png" alt="Pawsitive Futures">
+      </a>
+      <nav class="siteNav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="adopt.html" aria-current="page">Adopt</a>
+        <a href="index.html#mission">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="adoptIntro" aria-labelledby="adoptTitle">
+        <p class="eyebrow">Home / Adopt</p>
+        <h1 id="adoptTitle">Adopt a friend</h1>
+        <p>Meet our animals looking for a new home.</p>
+        <!-- These picture sources fit the banner to each screen size. -->
+        <picture class="adoptBanner">
+          <source media="(max-width: 40rem)" srcset="images/adopt-hero-rescue-event-mobile.png">
+          <source media="(max-width: 64rem)" srcset="images/adopt-hero-rescue-event-tablet.png">
+          <img src="images/adopt-hero-rescue-event-desktop.png" alt="Volunteers caring for dogs at a rescue event.">
+        </picture>
+      </section>
+
+      <!-- These filter names follow the design mockup. -->
+      <section class="filterBar" aria-label="Animal filters">
+        <h2>Filter:</h2>
+        <ul class="filterList">
+          <li>Species</li>
+          <li>Age</li>
+          <li>Size</li>
+        </ul>
+      </section>
+
+      <!-- The pet list shows the animals from the design. -->
+      <section class="adoptAnimals" aria-labelledby="animalTitle">
+        <h2 id="animalTitle">Every animal has a story waiting for a new chapter.</h2>
+        <ul class="adoptAnimalList">
+          <li>
+            <article class="adoptAnimalCard">
+              <picture>
+                <source media="(max-width: 40rem)" srcset="images/luna-tabby-cat-mobile.png">
+                <source media="(max-width: 64rem)" srcset="images/luna-tabby-cat-tablet.png">
+                <img src="images/luna-tabby-cat-desktop.png" alt="Luna, a tabby cat resting on a dark blanket." loading="lazy">
+              </picture>
+              <h3>Luna</h3>
+              <p>2 years old</p>
+              <span class="viewLabel">View</span>
+            </article>
+          </li>
+          <li>
+            <article class="adoptAnimalCard">
+              <picture>
+                <source media="(max-width: 40rem)" srcset="images/milo-puppy-mobile.png">
+                <source media="(max-width: 64rem)" srcset="images/milo-puppy-tablet.png">
+                <img src="images/milo-puppy-desktop.png" alt="Milo, a young puppy sitting on grass." loading="lazy">
+              </picture>
+              <h3>Milo</h3>
+              <p>1 year old</p>
+              <span class="viewLabel">View</span>
+            </article>
+          </li>
+          <li>
+            <article class="adoptAnimalCard">
+              <picture>
+                <source media="(max-width: 40rem)" srcset="images/bella-golden-retriever-mobile.png">
+                <source media="(max-width: 64rem)" srcset="images/bella-golden-retriever-tablet.png">
+                <img src="images/bella-golden-retriever-desktop.png" alt="Bella, a golden retriever sitting on a rug." loading="lazy">
+              </picture>
+              <h3>Bella</h3>
+              <p>3 years old</p>
+              <span class="viewLabel">View</span>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <!-- These three steps explain the adoption process. -->
+      <section class="processPanel" id="adoptionProcess" aria-labelledby="processTitle">
+        <div class="processIntro">
+          <h2 id="processTitle">The adoption process</h2>
+          <p>A simple process to bring your new friend home.</p>
+        </div>
+        <ol class="processSteps">
+          <li>
+            <span class="stepNumber" aria-hidden="true">1</span>
+            <h3>Apply</h3>
+          </li>
+          <li>
+            <span class="stepNumber" aria-hidden="true">2</span>
+            <h3>Meet</h3>
+          </li>
+          <li>
+            <span class="stepNumber" aria-hidden="true">3</span>
+            <h3>Adopt</h3>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="siteFooter">
+      <nav class="siteNav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="adopt.html" aria-current="page">Adopt</a>
+        <a href="index.html#mission">About</a>
+      </nav>
+    </footer>
+  </body>
+</html>
